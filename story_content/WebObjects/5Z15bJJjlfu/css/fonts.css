@@ -1,0 +1,13 @@
+@font-face {
+    font-family: "IntegralsUp";
+    src: url("../fonts/STIXIntegralsUpD-Bold.otf");
+}
+
+@font-face {
+    font-family: "SizeOneSym";
+    src: url("../fonts/STIXSizeOneSym-Regular.otf");
+}
+@font-face {
+    font-family: "avnAnton";
+    src: url("../fonts/Anton.ttf");
+}
